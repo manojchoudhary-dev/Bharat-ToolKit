@@ -14,7 +14,7 @@ Node itself (`node --test`).
 | --- | --- | --- |
 | [`india-format`](packages/india-format) | Indian number grouping (`12,34,567`), ₹ formatting, amount-in-words in English and Hindi, compact `1.2 Lakh` style | `npm install india-format` |
 | [`india-validate`](packages/india-validate) | Validators for PAN, GSTIN (with the real mod-36 checksum), IFSC, PIN code, mobile number, Aadhaar (Verhoeff checksum) and UPI IDs | `npm install india-validate` |
-| [`upi-qr`](packages/upi-qr) | Build and parse NPCI-spec UPI payment URIs (`upi://pay?...`) for QR codes and payment links | `npm install upi-qr` |
+| [`upi-qr-kit`](packages/upi-qr) | Build and parse NPCI-spec UPI payment URIs (`upi://pay?...`) for QR codes and payment links | `npm install upi-qr-kit` |
 | [`india-holidays`](packages/india-holidays) | Central Government gazetted holidays with Hindi names, plus `isHoliday` / `nextHoliday` helpers | `npm install india-holidays` |
 
 ## Quick taste
@@ -29,7 +29,7 @@ import { isValidGSTIN, isValidPAN } from 'india-validate';
 isValidGSTIN('27AAPFU0939F1ZV'); // true  (checksum verified)
 isValidPAN('AAAPL1234C');        // true
 
-import { buildUpiUri } from 'upi-qr';
+import { buildUpiUri } from 'upi-qr-kit';
 buildUpiUri({ vpa: 'chai@okhdfc', name: 'Chai Point', amount: 49, note: 'Masala chai' });
 // 'upi://pay?pa=chai%40okhdfc&pn=Chai%20Point&tn=Masala%20chai&am=49&cu=INR'
 
