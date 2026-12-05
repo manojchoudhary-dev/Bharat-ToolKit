@@ -28,7 +28,7 @@
   "repository": {
     "directory": "packages/upi-qr",
     "type": "git",
-    "url": "https://github.com/manojchoudhary-dev/Bharat-ToolKit"
+    "url": "git+https://github.com/manojchoudhary-dev/Bharat-ToolKit.git"
   },
   "scripts": {
     "test": "node --test"
