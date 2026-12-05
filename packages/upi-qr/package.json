@@ -1,1 +1,39 @@
-{"author":"Manoj Choudhary","description":"Build and parse NPCI-spec UPI payment URIs (upi://pay) for QR codes and payment links. Zero dependencies.","exports":{".":{"import":"./src/index.js","types":"./src/index.d.ts"}},"files":["src","README.md"],"homepage":"https://github.com/manojchoudhary-dev/Bharat-ToolKit/tree/main/packages/upi-qr","keywords":["upi","qr-code","india","payments","npcI","upi-intent","vpa","bhim"],"license":"MIT","main":"./src/index.js","name":"upi-qr","repository":{"directory":"packages/upi-qr","type":"git","url":"https://github.com/manojchoudhary-dev/Bharat-ToolKit"},"scripts":{"test":"node --test"},"type":"module","types":"./src/index.d.ts","version":"1.0.0"}
+{
+  "author": "Manoj Choudhary",
+  "description": "Build and parse NPCI-spec UPI payment URIs (upi://pay) for QR codes and payment links. Zero dependencies.",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "types": "./src/index.d.ts"
+    }
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "homepage": "https://github.com/manojchoudhary-dev/Bharat-ToolKit/tree/main/packages/upi-qr",
+  "keywords": [
+    "upi",
+    "qr-code",
+    "india",
+    "payments",
+    "npcI",
+    "upi-intent",
+    "vpa",
+    "bhim"
+  ],
+  "license": "MIT",
+  "main": "./src/index.js",
+  "name": "upi-qr-kit",
+  "repository": {
+    "directory": "packages/upi-qr",
+    "type": "git",
+    "url": "https://github.com/manojchoudhary-dev/Bharat-ToolKit"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "type": "module",
+  "types": "./src/index.d.ts",
+  "version": "1.0.0"
+}
