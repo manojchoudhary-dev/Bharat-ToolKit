@@ -1,4 +1,4 @@
-# upi-qr
+# upi-qr-kit
 
 Build and parse NPCI-spec UPI payment URIs (`upi://pay?...`) — the string
 that goes inside every UPI QR code and payment link. Zero dependencies,
@@ -9,13 +9,13 @@ Part of [Bharat Toolkit](https://github.com/manojchoudhary-dev/Bharat-ToolKit).
 ## Install
 
 ```bash
-npm install upi-qr
+npm install upi-qr-kit
 ```
 
 ## Usage
 
 ```js
-import { buildUpiUri, parseUpiUri, isValidVPA } from 'upi-qr';
+import { buildUpiUri, parseUpiUri, isValidVPA } from 'upi-qr-kit';
 
 buildUpiUri({ vpa: 'chai@okhdfc', name: 'Chai Point', amount: 49 });
 // 'upi://pay?pa=chai%40okhdfc&pn=Chai%20Point&am=49&cu=INR'
@@ -53,7 +53,7 @@ npm install qrcode
 
 ```js
 import QRCode from 'qrcode';
-import { buildUpiUri } from 'upi-qr';
+import { buildUpiUri } from 'upi-qr-kit';
 
 const uri = buildUpiUri({ vpa: 'chai@okhdfc', name: 'Chai Point', amount: 49 });
 
