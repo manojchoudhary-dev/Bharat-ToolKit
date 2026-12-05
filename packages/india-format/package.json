@@ -1,1 +1,41 @@
-{"author":"Manoj Choudhary","description":"Indian number formatting: lakh/crore grouping, ₹ formatting, amount in words (English & Hindi), compact Indian numbers","exports":{".":{"import":"./src/index.js","types":"./src/index.d.ts"}},"files":["src","README.md"],"homepage":"https://github.com/manojchoudhary-dev/Bharat-ToolKit/tree/main/packages/india-format","keywords":["india","indian-number-format","inr","rupee","lakh","crore","amount-in-words","hindi","number-to-words","currency"],"license":"MIT","main":"./src/index.js","name":"india-format","repository":{"directory":"packages/india-format","type":"git","url":"https://github.com/manojchoudhary-dev/Bharat-ToolKit"},"scripts":{"test":"node --test"},"type":"module","types":"./src/index.d.ts","version":"1.0.0"}
+{
+  "author": "Manoj Choudhary",
+  "description": "Indian number formatting: lakh/crore grouping, \u20b9 formatting, amount in words (English & Hindi), compact Indian numbers",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "types": "./src/index.d.ts"
+    }
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "homepage": "https://github.com/manojchoudhary-dev/Bharat-ToolKit/tree/main/packages/india-format",
+  "keywords": [
+    "india",
+    "indian-number-format",
+    "inr",
+    "rupee",
+    "lakh",
+    "crore",
+    "amount-in-words",
+    "hindi",
+    "number-to-words",
+    "currency"
+  ],
+  "license": "MIT",
+  "main": "./src/index.js",
+  "name": "india-format",
+  "repository": {
+    "directory": "packages/india-format",
+    "type": "git",
+    "url": "git+https://github.com/manojchoudhary-dev/Bharat-ToolKit.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "type": "module",
+  "types": "./src/index.d.ts",
+  "version": "1.0.0"
+}
