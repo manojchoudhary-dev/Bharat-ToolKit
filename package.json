@@ -1,1 +1,19 @@
-{"author":"Manoj Choudhary","description":"Bharat Toolkit — tiny zero-dependency npm packages for Indian developers","license":"MIT","name":"bharat-toolkit","private":true,"repository":{"type":"git","url":"https://github.com/manojchoudhary-dev/Bharat-ToolKit"},"scripts":{"test":"node --test packages/india-format/test/index.test.js packages/india-validate/test/index.test.js packages/upi-qr/test/index.test.js packages/india-holidays/test/index.test.js"},"type":"module","version":"1.0.0","workspaces":["packages/*"]}
+{
+  "author": "Manoj Choudhary",
+  "description": "Bharat Toolkit \u2014 tiny zero-dependency npm packages for Indian developers",
+  "license": "MIT",
+  "name": "bharat-toolkit",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manojchoudhary-dev/Bharat-ToolKit.git"
+  },
+  "scripts": {
+    "test": "node --test packages/india-format/test/index.test.js packages/india-validate/test/index.test.js packages/upi-qr/test/index.test.js packages/india-holidays/test/index.test.js"
+  },
+  "type": "module",
+  "version": "1.0.0",
+  "workspaces": [
+    "packages/*"
+  ]
+}
