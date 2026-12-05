@@ -31,7 +31,9 @@ Package names on npm are first-come-first-served. Check each one:
 ```bash
 npm view india-format
 npm view india-validate
-npm view upi-qr
+npm view upi-qr-kit
+> Name check done 5 Dec 2026 against the npm registry: `india-format`, `india-validate`, `upi-qr-kit` and `india-holidays` were all unregistered (404). The original name `upi-qr` was already taken, so the package is named `upi-qr-kit`. Re-run the `npm view` checks right before publishing in case anything changed.
+
 npm view india-holidays
 ```
 
